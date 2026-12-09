@@ -48,19 +48,19 @@ energy-efficiency benchmarking.
 2. **🔧 Preprocessing**
    - ⚡ **Determine power thresholds** for scanner modes (scanning, idle, and ecopowermode):
      - 📝 Run:  
-       `Data preprocessing/Determine power threshold_opt/Determine_power_threshold.ipynb`
+       `MRI_general_sustainability/Data preprocessing/Determine power threshold_opt/Determine_power_threshold.ipynb`
      - ✍️ Manually define the boundaries based on the measured power output.
      - 💾 Create a CSV file named `powerboundries_scanner_mapping.csv` and save it in:  
-       `Data storage Siemens/MRI data/powerboundries_scanner_mapping.csv`
+       `MRI_general_sustainability/Data storage Siemens/MRI data/powerboundries_scanner_mapping.csv`
    - 🐍 **Main preprocessing:**
-     - Run the Python script: `Data preprocessing/Data preprocessing_opt/data_preprocessing.py`
-   - 💾 **Output:** Preprocessed datasets will be saved in: `saved_datasets/preprocessing`
+     - Run the Python script: `MRI_general_sustainability/Data preprocessing/Data preprocessing_opt/data_preprocessing.py`
+   - 💾 **Output:** Preprocessed datasets will be saved in: `MRI_general_sustainability/saved_datasets/preprocessing`
 
 3. **📊 Run the MRI General Sustainability Analysis**
    - ⚠️ Before running the analysis, make sure that the preprocessing steps <br>
-     in `Data preprocessing/Data preprocessing_opt` have been completed.
+     in `MRI_general_sustainability/Data preprocessing/Data preprocessing_opt` have been completed.
    - 📓 Run the following Jupyter Notebook to perform the general MRI energy <br>
-     analysis and generate the plots for the *General Energy Paper*:  
+     analysis and generate the plots for the publication:  
      `MRI_general_sustainability/MRI_general_sustainability.ipynb`
    - The notebook covers:
      - 🧲 MRI scanner specifications and technical characteristics.
